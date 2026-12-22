@@ -85,7 +85,6 @@ merge_queue:
   # Scopes und testet unabhaengige PRs NICHT gegeneinander - fuer ein Repo,
   # dessen Nahtstellen (api.rs, store.rs, ...) fast jeder PR beruehrt, die
   # falsche Wahl.
-  mode: serial
   # CI-QUEUE-02 (04.10.2026): TWO queue runs at a time, was 1 (CI-03,
   # 25.09.2026). CI-03 chose 1 so that two queued PRs form ONE batch (one
   # Windows lane) instead of two runs; in serial mode the second run is
